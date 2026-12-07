@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Household digital inclusion and maternal-child health outcomes in Nigeria (NDHS 2024): analysis code"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+authors:
+  - family-names: "Surname"
+    given-names: "Given names"
+    affiliation: "Your institution"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - Demographic and Health Survey
+  - Nigeria
+  - digital inclusion
+  - maternal health
+  - child health

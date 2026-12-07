@@ -1,0 +1,14 @@
+# DHS data must not be shared publicly
+data/*.csv
+data/*.pkl
+data/*.dta
+data/*.sav
+data/*.DTA
+data/*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Office temporary files
+~$*

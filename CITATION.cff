@@ -5,10 +5,10 @@ version: 1.0.0
 date-released: 2026-12-07
 license: MIT
 authors:
-  - family-names: "Surname"
-    given-names: "Given names"
-    affiliation: "Your institution"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Oduse"
+    given-names: "Samuel"
+    affiliation: "University of KwaZulu-Natal"
+    orcid: "https://orcid.org/0000-0001-6463-6364"
 keywords:
   - Demographic and Health Survey
   - Nigeria

@@ -39,9 +39,6 @@ The full run takes about 10 minutes. Steps, in order:
 | `02_analysis.py` | Tables 1 to 4, Cox models, digital inclusion index, interaction and sensitivity analyses, E-values | `out/results.json`, `out/table1.csv`, `out/table2.csv` |
 | `02c_mortality_periods.py` | Neonatal and post-neonatal mortality models | `out/results_mortality_periods.json` |
 | `03_figure.py` | Figure 1 | `out/figure1.png` |
-| `04_build_manuscript.py` | Word manuscript built from the result files | `out/Manuscript_Digital_Inclusion_MCH_Nigeria.docx` |
-| `05_build_repro_log.py` | Reproducibility log | `out/Reproducibility_Log.docx` |
-
 The `out/` folder already contains the results from the published run, so the numbers can be checked without the raw data.
 
 ## Citation

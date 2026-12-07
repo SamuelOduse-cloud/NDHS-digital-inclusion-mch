@@ -1,0 +1,35 @@
+STEP 0. Raw file loaded: 27783 rows (births), 131 columns.
+        Unique women (mother_id): 18399; clusters (PSU): 1375; strata: 74.
+STEP 1. Integrity: record_id unique; duplicate mother_id x child_index pairs = 0.
+        Interview dates: 2023-2024, months [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(12)].
+        Agreement between child_alive=='no' and died_under5==1: 1.0000.
+        Dead children with age at death > months since birth: 0.
+STEP 2. Survey design: weight w = v005/1,000,000 (identical to sample_weight); PSU = v021; strata = v022 (state x residence).
+STEP 3. Exposures coded 1/0: mobile (woman owns mobile phone, v169a); internet12 (woman used internet in last 12 months, v171a);
+        tv and radio_hh (household owns, v121/v120; 'not a de jure resident' set to missing, n=184 births).
+        digital_index = sum of the four exposures (0-4); missing if any component missing.
+STEP 4. Covariates recoded: maternal age (15-19, 20-34, 35-49); education (v106); wealth quintile (v190); residence (v025);
+        region (v024) and state (sstate); religion (Islam, Christian, Other); union status (v501); working (v714);
+        health insurance (v481); distance to facility a big problem (v467d); parity (v201) and birth order (bord) grouped 1, 2-3, 4-5, 6+;
+        child sex (b4); multiple birth (b0); short preceding birth interval (b11 <24 months; first births coded not short).
+STEP 5. ANC outcomes (most recent birth, 0-35 months, n=14040):
+        anc4 = 4+ ANC visits (m14); 'don't know' number of visits (n=383) counted as not 4+ following the Guide to DHS Statistics.
+        anc_early = first ANC visit before month 4 of pregnancy (m13); women with no ANC or unknown timing coded 0.
+STEP 6. Delivery outcomes (all births 0-35 months, n=15993):
+        facility = delivered in a public, private or faith-based health facility (m15); home, 'other', pharmacy and PPMV coded 0.
+        sba = delivery assisted by doctor or nurse/midwife (m3a, m3b). Auxiliary midwife (m3h) not present in the compact file.
+STEP 7. Vaccination (living children 12-23 months, n=4937): card or mother's report counted as vaccinated; 'don't know' counted as not vaccinated (DHS convention).
+        full_basic = BCG + 3 doses DPT-containing (pentavalent) + 3 doses polio (excluding birth dose) + measles 1.
+        zero_dose = no dose of DPT-containing vaccine (DPT1 = 0).
+STEP 8. Survival (all births 0-59 months, n=27783): event = death (b5); time = age at death in months (b7) or current age in months (b19);
+        0.5 month added to all durations (mid-month convention). Deaths observed: 2206.
+        Neonatal death (died_neonatal) analysed among births 1+ months before interview; infant death among births 12+ months before interview.
+STEP 9. Missing values in exposures and core covariates (births):
+        tv: 184
+        radio_hh: 184
+        Complete-case births: 27599 of 27783 (99.34%). Only household assets for non-de jure residents were missing.
+        Analytic sample s_anc: eligible 14040, complete case 13939
+        Analytic sample s_del: eligible 15993, complete case 15878
+        Analytic sample s_vac: eligible 4937, complete case 4906
+        Analytic sample s_u5: eligible 27783, complete case 27599
+        Analytic sample s_women: eligible 18399, complete case 18262
